@@ -1,0 +1,16 @@
+# Node modules (không cần đẩy lên GitHub)
+node_modules/
+package.json
+package-lock.json
+
+# Hệ thống
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VSCode
+.vscode/
+
+# File tạm
+*.log
+*.tmp
